@@ -14,3 +14,8 @@ venv/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Ignore unrelated Python files
+/1785612917065-certificate.py
+/session1.py
+/test.py
