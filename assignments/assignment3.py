@@ -422,10 +422,97 @@ else:
 ----------------------------------------------------------------------------------------------
 E. Python COMPLEX CONDITIONS (AND / OR / NOT)
 41. Check whether a number is divisible by 5 and 11.
-"""
+
 num = int(input("enter your number : "))
 if num%5==0 and num %11==0:
     print('divisible by both')
 else :
     print('not divisible by both')
+
+42. Check if a person is eligible for loan:
+●
+age ≥ 21
+●
+salary ≥ 25,000
+●
+credit score ≥ 700
+
+age = int(input("Enter age: "))
+salary = float(input("Enter salary: "))
+credit_score = int(input("Enter credit score: "))
+
+if age >= 21 and salary >= 25000 and credit_score >= 700:
+    print("Eligible for loan")
+else:
+    print("Not eligible for loan")
+
+43. Validate login using username AND password.
+# Stored valid credentials
+stored_username = "admin"
+stored_password = "password123"
+
+username = input("Enter username: ")
+password = input("Enter password: ")
+
+if username == stored_username and password == stored_password:
+    print("Login successful")
+else:
+    print("Invalid username or password")
+
+44. Check student pass condition:
+●
+All subjects ≥ 40
+●
+Average ≥ 50
+
+sub1 = float(input("Enter marks for Subject 1: "))
+sub2 = float(input("Enter marks for Subject 2: "))
+sub3 = float(input("Enter marks for Subject 3: "))
+
+average = (sub1 + sub2 + sub3) / 3
+
+if sub1 >= 40 and sub2 >= 40 and sub3 >= 40 and average >= 50:
+    print("Pass")
+else:
+    print("Fail")
+    
+
+45. Check if a number lies between 10 and 100.
+num = float(input("Enter a number: "))
+
+if num >= 10 and num <= 100:
+    print("The number lies between 10 and 100")
+else:
+    print("The number does not lie between 10 and 100")
+
+48. Check whether an email format is valid.
+email = input("Enter your email: ")
+
+if "@" in email and "." in email and " " not in email:
+    print("Valid email format")
+else:
+    print("Invalid email format")
+49. Determine insurance eligibility using age, health status, and income.
+
+age = int(input("Enter age: "))
+health_status = input("Enter health status (good/poor): ")
+income = float(input("Enter annual income: "))
+
+if 18 <= age <= 65 and health_status == "good" and income >= 300000:
+    print("Eligible for insurance")
+else:
+    print("Not eligible for insurance")
+
+50. Check leap year using complete leap year logic.
+year = int(input("Enter a year: "))
+
+
+if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+    print(f"{year} is a leap year")
+else:
+    print(f"{year} is not a leap year")
+-------------------------------------------------------------------------------------------------
+F. INTERVIEW-LEVEL PYTHON LOGIC QUESTIONS
+"""
+
 
