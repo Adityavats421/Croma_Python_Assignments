@@ -419,19 +419,13 @@ elif score < 85:
     print("Performance Rating: Good")
 else:
     print("Performance Rating: Excellent")
-
+----------------------------------------------------------------------------------------------
+E. Python COMPLEX CONDITIONS (AND / OR / NOT)
+41. Check whether a number is divisible by 5 and 11.
 """
-
-score = float(input("Enter performance score (0-100): "))
-
-if score < 0 or score > 100:
-    print("Invalid score")
-elif score < 50:
-    print("Performance Rating: Poor")
-elif score < 70:
-    print("Performance Rating: Average")
-elif score < 85:
-    print("Performance Rating: Good")
-else:
-    print("Performance Rating: Excellent")
+num = int(input("enter your number : "))
+if num%5==0 and num %11==0:
+    print('divisible by both')
+else :
+    print('not divisible by both')
 
