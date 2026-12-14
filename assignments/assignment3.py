@@ -581,13 +581,5 @@ else:
 55. Validate strong password using multiple conditions.
 
 """
-password = input('enter your password : ')
-if 'a' <= password <= 'z':
-    print('weak password. add at least one capital and one ')
-    if 'A'<= password <= "Z":
-        print('sadas')
-        if "!@#$%^&*()" in password :
-            print('strong')
-else :
-    print('weak')
+
     
