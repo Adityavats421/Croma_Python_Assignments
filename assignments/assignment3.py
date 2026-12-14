@@ -513,6 +513,81 @@ else:
     print(f"{year} is not a leap year")
 -------------------------------------------------------------------------------------------------
 F. INTERVIEW-LEVEL PYTHON LOGIC QUESTIONS
+51. Write a Python program to calculate income tax using slabs.
+income = int(input("Enter your income: "))
+
+if income <= 400000:
+    print("No tax")
+elif income <= 800000:
+    tax = (income - 400000) * 0.01
+    print(tax)
+elif income <= 1200000:
+    tax = 4000 + (income - 800000) * 0.15
+    print(tax)
+else:
+    tax = 4000 + 60000 + (income - 1200000) * 0.20
+    print(tax)
+
+52. Create an ATM withdrawal program with balance checks.
+balance = 100000
+
+function = input('enter what you want to do (withdraw/deposit)')
+amt = int(input('enter amt you want to deposit/withdraw :'))
+
+if function == 'withdraw':
+    balance-= amt
+    print('amt withdrawn . current balance = ',balance)
+elif function == "deposit":
+    balance += amt
+    print('amt deposited . current balance =' , balance)
+else:
+    print('invalid operation')
+
+53. Check promotion eligibility using experience and performance.
+experience = float(input("Enter years of experience: "))
+rating = int(input("Enter performance rating (1 to 5): "))
+
+if experience >= 3:
+    if rating >= 4:
+        print("Eligible for promotion!")
+    else:
+        print("Not eligible: Performance rating must be 4 or higher.")
+else:
+    print("Not eligible: Minimum 3 years of experience required.")
+    
+54. Implement a grading system using nested if–else.
+marks = float(input("Enter your marks (0 to 100): "))
+
+if marks < 0 or marks > 100:
+    print("Invalid marks! Please enter a value between 0 and 100.")
+else:
+    if marks >= 90:
+        print("Grade: A+")
+    else:
+        if marks >= 80:
+            print("Grade: A")
+        else:
+            if marks >= 70:
+                print("Grade: B")
+            else:
+                if marks >= 60:
+                    print("Grade: C")
+                else:
+                    if marks >= 50:
+                        print("Grade: D")
+                    else:
+                        print("Grade: F (Fail)")
+
+55. Validate strong password using multiple conditions.
+
 """
-
-
+password = input('enter your password : ')
+if 'a' <= password <= 'z':
+    print('weak password. add at least one capital and one ')
+    if 'A'<= password <= "Z":
+        print('sadas')
+        if "!@#$%^&*()" in password :
+            print('strong')
+else :
+    print('weak')
+    
