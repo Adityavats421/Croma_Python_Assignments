@@ -35,12 +35,136 @@ for i in list1:
 print(count)
 
 5. Write a program to reverse a list without using built-in functions.
-
-"""
 list1 = [12,43,62,5,8]
 rev =[]
 for i in range(-1,-(len(list1))-1,-1):
     rev.append(list1[i])
 print(rev)
+
+
+6. Write a program to check if an element exists in a list.
+l = [2,43,56,7]
+ele = 122
+
+if ele in l :
+    print('exists')
+else :
+    print('not exists')
+
+7. Write a Python program to remove duplicate elements from a list.
+list1 = [12,34,65,7,54,6,7,7,65]
+
+buffer = []
+for  i in range (0,len(list1)):
+    if list1[i] not in buffer:
+        buffer.append(list1[i])
+
+print(buffer)
+
+8. Write a program to sort a list in ascending and descending order.
+
+list1 = [12,2,35,42,12]
+ascend = sorted(list1)
+descend = sorted(list1, reverse = True)
+print(ascend)
+print(descend)
+
+9. Write a program to merge two lists and remove duplicates.
+list1 = [12,2,35,42,12]
+list2 = [14,6,3,9,67]
+
+list3 = []
+list4 =list1 + list2
+print(list4)
+
+for i in range(0,len(list4)):
+    if list4[i] not in list3:
+        list3.append(list4[i])
+print(list3)
+
+10. Write a program to find common elements between two lists.
+list1 = [12,2,35,42,12]
+list2 = [14,12,3,9,67]
+
+common = []
+for i in range(0,len(list1)):
+    if list1[i] in list2 and list1[i] not in common :
+        common.append(list1[i])
+
+print('common element: ',common)
+
+11. Write a program to split a list into even and odd numbers.
+list1 = [12,2,5,454,43,5,7]
+
+even = []
+odd = []
+for item in list1:
+    if item %2 == 0:
+        even.append(item)
+    else:
+        odd.append(item)
+print("even :" , even)
+print("odd :" , odd)
+
+12. Write a program to rotate a list by n positions.
+list1 = [12,2,5,454,43,5,7]
+
+n = 4
+list2 = []
+list2 = list1[n:] + list1[:n]
+print(list2)
+
+13. Write a Python program to find the second largest number in a list.
+list1 = [1,23,4,56,12,43]
+
+largest = 0
+second_largest =0
+
+for num in list1:
+    if num > largest :
+        second_largest = largest
+        largest = num
+
+    elif num > second_largest and num != largest:
+        second_largest = num
+print(second_largest)
+
+"""
+
+
+
+
+    
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     
 
