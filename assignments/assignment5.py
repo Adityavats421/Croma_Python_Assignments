@@ -114,6 +114,7 @@ list2 = []
 list2 = list1[n:] + list1[:n]
 print(list2)
 
+
 13. Write a Python program to find the second largest number in a list.
 list1 = [1,23,4,56,12,43]
 
@@ -129,8 +130,63 @@ for num in list1:
         second_largest = num
 print(second_largest)
 
+14. Write a program to flatten a nested list.
+
+list1 = [1,[1,4],[34,7],8]
+list2 = []
+for i in list1:
+    if isinstance (i,list):
+        for j in i:
+            list2.append(j)
+    else:
+        list2.append(i)
+print(list2)
+
+15. Write a program to count frequency of each element in a list.
+list1 = [1, 23, 4, 56, 12, 43, 43]
+freq = []
+
+for i in list1:
+  if i not in freq:
+    freq.append(i)
+    count = 0
+    for j in range(0, len(list1)):  
+      if i == list1[j]:  
+        count += 1
+    print(f"{i}: {count}")
+
+16. Write a program to replace all negative numbers with zero in a list.
+l = [1,2,34,-3,-12]
+
+for i in range(0,len(l)):
+    if l[i] < 0:
+        l[i] = 0
+print(l)
+
+17. Write a program to remove all occurrences of a given element from a list.
+
+l = [12,3,45,67,6,67]
+l2 = []
+for i in range(0,len(l)):
+    if l[i] not in l2:
+        l2.append(l[i])
+print(l2)
+
+18. Write a program to check if a list is a palindrome.
+
+l = [1, 2, 3, 2, 1]
+
+if l == l[::-1]:
+    print("Palindrome")
+else:
+    print("Not a palindrome")
+
 """
 
+
+
+    
+        
 
 
 
